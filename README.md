@@ -12,6 +12,10 @@ Cybersecurity engineer in San Diego. I do technical integration for shipboard ne
 CCNP Enterprise · Security+ · CySA+ · PenTest+ · SSCP · Associate of ISC2 (CCSP)
 
 ## Featured projects
+Hybrid TLS handshakes layering Post Quantum Cryptography on top of current encryption algorithms.
 
 ## Education
 B.S. Cybersecurity and Information Assurance, Western Governors University (2026)
+
+## Contact
+https://www.linkedin.com/in/bobkromer/
