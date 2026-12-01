@@ -1,16 +1,17 @@
-## Hi there 👋
+# Bob Kromer
 
-<!--
-**kromedome767/kromedome767** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity engineer in San Diego. I do technical integration for shipboard networks by day and serve as a Cyber Warfare Technician in the Navy Reserve. This is where I keep my lab builds, write-ups, tools, etc.
 
-Here are some ideas to get you started:
+## What I work on
+- Network and infrastructure security (enterprise routing/switching, defensive ops)
+- Cloud security and compliance (CMMC, PQC)
+- Homelab: self-hosted services and local LLMs on small-form-factor hardware
+- Post-quantum cryptography (BS capstone)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Certifications
+CCNP Enterprise · Security+ · CySA+ · PenTest+ · SSCP · Associate of ISC2 (CCSP)
+
+## Featured projects
+
+## Education
+B.S. Cybersecurity and Information Assurance, Western Governors University ([2026])
