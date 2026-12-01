@@ -14,4 +14,4 @@ CCNP Enterprise · Security+ · CySA+ · PenTest+ · SSCP · Associate of ISC2 (
 ## Featured projects
 
 ## Education
-B.S. Cybersecurity and Information Assurance, Western Governors University ([2026])
+B.S. Cybersecurity and Information Assurance, Western Governors University (2026)
